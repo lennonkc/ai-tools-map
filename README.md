@@ -75,6 +75,8 @@
 - [claude-code-templates](https://github.com/davila7/claude-code-templates)
 - [Anthropic Agent Skills](https://github.com/anthropics/skills)
   - Filesystem-based skill directories centered on `SKILL.md`, with instructions and optional scripts or resources loaded on demand.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+  - 5 `SKILL.md` clinical/nutrition agent skills (`CC BY 4.0`), zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 11 read-only tools), 16 core WHO Asia-Pacific calculators, and a 15-language directory (informational reference; avoid sending PHI).
 
 #### Knowledge <!-- markmap: fold -->
 
