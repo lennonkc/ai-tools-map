@@ -470,6 +470,7 @@
 - [Google NotebookLM](https://notebooklm.google.com/) ⭐
 - [Open Notebook](https://github.com/lfnovo/open-notebook)
   - Self-hosted research and knowledge-management tool with source ingestion, retrieval, citations, and configurable AI models.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Second Me](https://github.com/mindverse/Second-Me)
 - [SurfSense](https://github.com/MODSetter/SurfSense)
   - Self-hostable research assistant that aggregates personal and team sources into a searchable knowledge base.
